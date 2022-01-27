@@ -1,7 +1,8 @@
 Welcome to the I:COA WIKI!
 
+# About 
 
-I: COA is a community-based discord server. This repo is dedicated to the VUEJS website using node/npm to build.
+Indiana: Crossroads of America (I: COA) is a discord server based for residents of the state of Indiana. I: COA is rolling out a website that will allow easy-streamlined user experiences. Stay tuned as we announce new features, rollouts, and more!
 
 
 If you need help with installing or building the instance, this is the best place.
