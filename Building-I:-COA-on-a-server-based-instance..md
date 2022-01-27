@@ -40,16 +40,17 @@ After that type ``sudo mv indiana-crossroads-of-america project`` then type ``cd
 
 # Install Dependencies using npm 
 
-First you'll want to run ``sudo npm i`` in the project directory``
+First you'll want to run ``sudo npm i`` in the project directory
 
 Next you'll want to run ``npm install -g serve``
 
 # Starting
 > All these are advised to be used in TMUX if you want the session to run after window-close.
 
--M1: ``sudo PORT=80 npx vue-cli-service serve --port 80``
+-M1: ``sudo PORT=80 npx vue-cli-service serve --port 80`` > forces bind to 80.
 
--M2: ``sudo npm run serve``
+-M2: ``sudo npm run serve`` > binds to next available open port
 
--M3: ``serve -s dist -l 80`` < REQUIRES: -g serve, and a dist dir with built program.
+-M3: ``serve -s dist -l 80`` < REQUIRES: -g serve, and a dist directory with built program.
+-M4: ``npm run build serve -s dist -l 80``
 
