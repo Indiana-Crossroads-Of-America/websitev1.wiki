@@ -10,6 +10,7 @@ If you need help with installing or building the instance, this is the best plac
 * [Localized Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine.)
 * [Servers](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-a-server-based-instance.)
 
+# Team Contact/Roles
 Contacts: 
 >[JulesBeHere#9371 (Project Lead)](mailto:julesbhere@indianacrossroadsofamerica.com)
 
