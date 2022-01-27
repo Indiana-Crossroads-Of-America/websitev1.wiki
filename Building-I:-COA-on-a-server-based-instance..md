@@ -45,7 +45,16 @@ First you'll want to run ``sudo npm i`` in the project directory
 Next you'll want to run ``npm install -g serve``
 
 # Starting
-> All these are advised to be used in TMUX if you want the session to run after window-close.
+type ``tmux``
+Press ``WIN+B then ,`` name it HTTP.
+
+Then follow the steps above, navigate to the /vue/project then run ``sudo serve -s dist -l 80`` to serve it via 80.
+
+*[TMUX](https://tmuxcheatsheet.com/)
+
+
+
+# Secondary Commands
 
 First, build using ``sudo npm run build``
 
