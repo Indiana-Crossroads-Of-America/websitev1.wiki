@@ -57,13 +57,15 @@ Then follow the steps above, navigate to the /vue/project then run ``sudo serve 
 
 # Secondary Commands
 
-First, build using ``sudo npm run build``
+> We ask that you consult somebody before utilizing these on a master-server host/live instances. These commands are anticipated for developers if they're experiencing issues. The command list above^ will work best and quicker than other commands.
+
 
 -M1: ``sudo PORT=80 npx vue-cli-service serve --port 80`` > forces bind to 80.
 
 -M2: ``sudo npm run serve`` > binds to next available open port
 
 -M3: ``serve -s dist -l 80`` < REQUIRES: -g serve, and a dist directory with built program.
+
 -M4: ``npm run build serve -s dist -l 80``
 
 # Contacts:
