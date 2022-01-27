@@ -11,6 +11,7 @@ Second, install NPM & git
 ``sudo apt install npm`` ``sudo apt install git``
 
 # Getting proper versioning
+> For some reason, node installs a really old version.
 
 The first command you'll run is ``npm cache clean -f``
 
@@ -19,4 +20,10 @@ The next command you'll run is ``npm install -g n``
 After that, run ``sudo n stable`` and then ``sudo reboot``
 
 You'll want to check your version using ``node --version`` 
->As of 1/27/22 node is suppose to be ``v16.13.0``
+>As of 1/27/22 node is suppose to be ``v16.13.* (May be 13.2 or 13.3)``
+
+![](https://img.rlmtech.xyz/KHs4dvRERy.png)
+
+# Getting The Repo
+
+run 
