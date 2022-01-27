@@ -1,4 +1,4 @@
-_Are you trying to build I: COA on a server? See [Here](#)_
+_Are you trying to build I: COA on a server? See [Here](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-a-server-based-instance.)_
 
 # Getting Started
 
