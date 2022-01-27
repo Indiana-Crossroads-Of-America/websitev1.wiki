@@ -74,7 +74,7 @@ Then follow the steps above, navigate to the /vue/project then run ``sudo serve 
 
 -M4: ``npm run build serve -s dist -l 80``
 
-# Contacts:
+# Contacts
 
 If you're having issues, see the contact form on the homepage-wiki.
 
