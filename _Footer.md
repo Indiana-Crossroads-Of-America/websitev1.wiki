@@ -1,1 +1,1 @@
-Written by [Ross](https://github.com/RossMdevs) | Information relayed here is information 
+Written by [Ross](https://github.com/RossMdevs) | Information relayed here is public-domain information. 
