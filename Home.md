@@ -12,6 +12,6 @@ If you need help with installing or building the instance, this is the best plac
 
 # Team Contact/Roles
 Contacts: 
->[JulesBeHere#9371 (Project Lead)](mailto:julesbhere@indianacrossroadsofamerica.com)
+>[JulesBeHere#9371 (Project Lead)](mailto:julesbehere@indianacrossroadsofamerica.com)
 
 >[RossM.#9999 (Security Lead)](mailto:ross@indianacrossroadsofamerica.com)
