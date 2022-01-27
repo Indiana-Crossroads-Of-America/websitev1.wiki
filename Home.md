@@ -6,9 +6,9 @@ I: COA is a community-based discord server. This repo is dedicated to the VUEJS 
 
 If you need help with installing or building the instance, this is the best place.
 
-# Building:
+# Building
 * [Localized Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine.)
-
+* [Servers](#)
 
 Contacts: 
 >[JulesBeHere#9371 (Project Lead)](mailto:julesbhere@indianacrossroadsofamerica.com)
