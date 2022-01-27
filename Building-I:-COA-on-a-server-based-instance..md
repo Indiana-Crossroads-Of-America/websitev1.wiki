@@ -1,7 +1,13 @@
  _Trying to run I: COA on a local machine? [See here](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine.)_
 > I: COA can run on ubuntu
 
-**You will need SUDOER's permissions.**
+# Prerequisites
+
+* You need SUDO to launch these builds
+* Ensure the machine you're using is __YOUR__ machine
+* Ensure you're using Ubuntu 18.04 *Minimum* 
+* You don't need enterprise-grade hardware, but we recommended a medium-based VPS/Cloud Compute to handle each dependency.
+
 
 # Getting Dependencies 
 
@@ -9,7 +15,7 @@ First, update `` sudo apt update``
 
 ![](https://img.rlmtech.xyz/a8OKqejev8.png)
 
-Second, install NPM & git
+Second, npm, git and tmux installs
 
 ``sudo apt install npm``
  
