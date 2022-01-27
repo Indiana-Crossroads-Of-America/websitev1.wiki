@@ -47,6 +47,8 @@ Next you'll want to run ``npm install -g serve``
 # Starting
 > All these are advised to be used in TMUX if you want the session to run after window-close.
 
+First, build using ``sudo npm run build``
+
 -M1: ``sudo PORT=80 npx vue-cli-service serve --port 80`` > forces bind to 80.
 
 -M2: ``sudo npm run serve`` > binds to next available open port
