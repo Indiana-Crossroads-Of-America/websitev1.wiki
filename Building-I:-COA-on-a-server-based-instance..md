@@ -10,7 +10,11 @@ First, update `` sudo apt update``
 
 Second, install NPM & git
 
-``sudo apt install npm`` ``sudo apt install git``
+``sudo apt install npm``
+ 
+``sudo apt install git``
+
+``sudo apt install tmux``
 
 # Getting proper versioning
 > For some reason, node installs a really old version.
@@ -32,4 +36,6 @@ First, run ``sudo mkdir /home/vue/ && cd /home/vue``
 
 Next, run ``git clone https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america.git`` in /home/vue
 
-After that type ``sudo mv indiana-crossroads-of-america project``
+After that type ``sudo mv indiana-crossroads-of-america project`` then type ``cd project``
+
+Next you'll want to run ``sudo npm i`` in the project directory``
