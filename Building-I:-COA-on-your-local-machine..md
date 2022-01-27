@@ -20,6 +20,8 @@ Next, run ``git clone https://github.com/Indiana-Crossroads-Of-America/indiana-c
 
  You'll have to navigate to the folder, type ``cd /indiana-crossroads-of-america``.
 
+# Building and Launching 
+
 Next, you'll need to run ``npm i`` "You'll see a bunch of DEPRECREATED information, ignore that"
 ![](https://img.rlmtech.xyz/RyXPA5selh.png)
 
