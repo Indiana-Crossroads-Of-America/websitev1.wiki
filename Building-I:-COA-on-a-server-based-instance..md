@@ -1,3 +1,4 @@
+ _Trying to run I: COA on a local machine? [See here](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine.)_
 > I: COA can run on ubuntu
 
 **You will need SUDOER's permissions.**
