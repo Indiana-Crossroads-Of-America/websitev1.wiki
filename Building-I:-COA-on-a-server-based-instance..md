@@ -47,7 +47,7 @@ Next you'll want to run ``npm install -g serve``
 
 # Starting
 type ``tmux``
-Press ``WIN+B then ,`` name it HTTP.
+Press ``CTRL + B then ,`` name it HTTP.
 
 Then follow the steps above, navigate to the /vue/project then run ``sudo serve -s dist -l 80`` to serve it via 80.
 
@@ -65,4 +65,8 @@ First, build using ``sudo npm run build``
 
 -M3: ``serve -s dist -l 80`` < REQUIRES: -g serve, and a dist directory with built program.
 -M4: ``npm run build serve -s dist -l 80``
+
+# Contacts:
+
+If you're having issues, see the contact form on the homepage-wiki.
 
