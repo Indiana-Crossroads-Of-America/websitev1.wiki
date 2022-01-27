@@ -30,7 +30,7 @@ You'll want to check your version using ``node --version``
 
 ![](https://img.rlmtech.xyz/KHs4dvRERy.png)
 
-# Getting The Repo
+# Getting The Repo and going to it
 
 First, run ``sudo mkdir /home/vue/ && cd /home/vue``
 
@@ -38,4 +38,18 @@ Next, run ``git clone https://github.com/Indiana-Crossroads-Of-America/indiana-c
 
 After that type ``sudo mv indiana-crossroads-of-america project`` then type ``cd project``
 
-Next you'll want to run ``sudo npm i`` in the project directory``
+# Install Dependencies using npm 
+
+First you'll want to run ``sudo npm i`` in the project directory``
+
+Next you'll want to run ``npm install -g serve``
+
+# Starting
+> All these are advised to be used in TMUX if you want the session to run after window-close.
+
+-M1: ``sudo PORT=80 npx vue-cli-service serve --port 80``
+
+-M2: ``sudo npm run serve``
+
+-M3: ``serve -s dist -l 80`` < REQUIRES: -g serve, and a dist dir with built program.
+
