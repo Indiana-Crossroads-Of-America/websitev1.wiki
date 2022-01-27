@@ -1,5 +1,7 @@
 > I: COA can run on ubuntu
 
+**You will need SUDOER's permissions.**
+
 # Getting Dependencies 
 
 First, update `` sudo apt update``
@@ -26,4 +28,8 @@ You'll want to check your version using ``node --version``
 
 # Getting The Repo
 
-run 
+First, run ``sudo mkdir /home/vue/ && cd /home/vue``
+
+Next, run ``git clone https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america.git`` in /home/vue
+
+After that type ``sudo mv indiana-crossroads-of-america project``
