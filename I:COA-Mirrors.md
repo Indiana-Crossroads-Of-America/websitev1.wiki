@@ -1,5 +1,11 @@
-# These URL's are updated once a week.
+# Basic Information
 
+We at I:COA believe in network security, and ease for every member. That's why we have schedules to automate our codebase updates. We operate on the following schedule below. 
+
+* Once a week 
+* ASAP once a bug/vulnerability is known.
+
+# Mirrors 
 
 ## RLMTECH Downloads:
 
