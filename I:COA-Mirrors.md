@@ -19,4 +19,4 @@ Wget may be utilized by running: ``wget https://eu-downloads.rlmtech.xyz/listing
 
 ```git clone https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america.git /tmp/```
 
-*You can run `git pull then git checkout` to update without having to git clone again.*
+*You can run `git pull && git checkout` to update without having to git clone again.*
