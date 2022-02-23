@@ -1,4 +1,8 @@
-_Are you trying to build I: COA on a server? See [Here](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-a-server-based-instance.)_
+_Are you trying to build I: COA on a server? See [Here](https://github.com/Indiana-Crossroads-Of-America/website/wiki/Deploying-via-servers)_
+
+# Read Me
+
+I:COA authorizes localized building on your machine, if you plan to implement code make a PR (Pull Request).
 
 # Getting Started
 
