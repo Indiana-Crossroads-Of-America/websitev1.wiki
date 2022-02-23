@@ -2,13 +2,15 @@ Welcome to the I:COA WIKI!
 
 # About 
 
-Indiana: Crossroads of America (I: COA) is a discord server based for residents of the state of Indiana. I: COA is rolling out a website that will allow easy-streamlined user experiences. Stay tuned as we announce new features, rollouts, and more!
+Indiana: Crossroads of America (I: COA) is a discord server based for residents of the state of Indiana. I: COA is rolling out a website that will allow members to get event info, view the news, or apply for opportunities. 
+
+Stay tuned as we announce new features, rollouts, and more!
 
 
-Any I: COA user is allowed to install, build and deploy their own the instance of I: COA VUEJS instance. We will roll out a specific policy for I: COA users building their own instances.
+We believe in internet freedom, which is why we allow our community to see what we develop and deploy. 
 
 
-# Building
+# Building I:COA on dedicated machines.
 * [Localized Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine.)
 * [Servers](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-a-server-based-instance.)
 
