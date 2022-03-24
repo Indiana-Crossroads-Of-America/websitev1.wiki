@@ -2,7 +2,7 @@ Welcome to the I:COA WIKI!
 
 # Enterprise & Commercial Agreement.
 
-Please see [Commercial Agreement. ]()
+Please see [Commercial Agreement. ](https://github.com/Indiana-Crossroads-Of-America/website/wiki/Commercial-Agreement)
 
 # About 
 
@@ -16,7 +16,7 @@ We believe in internet freedom, which is why we allow our community to see what 
 
 # Building I:COA on dedicated machines.
 * [Localized Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine.)
-* [Servers](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-a-server-based-instance.)
+* [Servers]()
 
 # Team Contact/Roles
 Contacts: 
