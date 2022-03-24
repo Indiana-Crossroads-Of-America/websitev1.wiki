@@ -1,1 +1,1 @@
-Written by [Ross](https://github.com/RossMdevs) | Information relayed here is public-domain information. 
+Information relayed in this document is marked as NON-CONFIDENTIAL and public use.
