@@ -11,7 +11,8 @@ Welcome to the tutorial on how to run I: COA on your local machine.
 Before we get started, ensure you have these applications on your computer
 * GitSCM (https://git-scm.com/)
 * NodeJS v16 (https://nodejs.org/en/download/)
-* NPM (comes with NodeJS download)
+* NPM (Comes with NodeJS download)
+* Visual Studio Code (Optional)
 
 
 First, CD (Navigate to) an empty folder on your machine where you'd like to put the repository.
