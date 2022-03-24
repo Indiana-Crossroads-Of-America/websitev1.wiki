@@ -1,7 +1,7 @@
 Notice:
 
-Do not use I:COA's freeware, code, media or other hosted content in a commercial **period.**
-Using I:COA source code commercially is prohibited, and future help will be terminated if caught using materials for monetary value.
+Do not use I:COA's freeware, code, media or other hosted content without appropriate consent from authorized parties.
+Using I:COA source code without prior consent from authorized parties is prohibited.
 
 Resources:
 * [NodeJS](https://nodejs.org/en/download/)
