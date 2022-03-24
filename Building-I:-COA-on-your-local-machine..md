@@ -24,10 +24,10 @@ Next, run ``git clone https://github.com/Indiana-Crossroads-Of-America/indiana-c
 
 # Building and Launching 
 
-Next, you'll need to run ``npm i`` "You'll see a bunch of DEPRECREATED information, ignore that"
+Next, you'll need to run ``npm i`` "You'll see DEPRECREATED notifications, they can be safely ignored."
 ![](https://img.rlmtech.xyz/RyXPA5selh.png)
 
-Lastly, you'll want to run ``npm run serve -- --port 3000``. (Note Again you'll see alot of unrelated information. You'll know if this worked if you see this and can visit http://localhost:3000
+Lastly, you'll want to run ``npm run serve -- --port 3000``. (Note Again you'll see a lot of unrelated information. You'll know if this worked if you see this and can visit http://localhost:3000
 
 ![](https://img.rlmtech.xyz/e37ZQMf5n8.png)
 
