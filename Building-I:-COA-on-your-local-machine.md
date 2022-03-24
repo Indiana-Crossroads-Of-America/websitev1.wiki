@@ -9,11 +9,9 @@ I:COA authorizes localized building on your machine, if you plan to implement co
 Welcome to the tutorial on how to run I: COA on your local machine.
 
 Before we get started, ensure you have these applications on your computer
-* GitSCM (https://git-scm.com/)
-* NodeJS v16 (https://nodejs.org/en/download/)
-* NPM (Comes with NodeJS download)
-* Visual Studio Code (Optional)
-
+* [GitSCM](https://git-scm.com/)
+* [NodeJS v16 - *pre# packaged with NPM*](https://nodejs.org/en/download/)
+* Your preferred IDE.
 
 First, CD (Navigate to) an empty folder on your machine where you'd like to put the repository.
 ![](https://img.rlmtech.xyz/70gWWowU7f.png)
