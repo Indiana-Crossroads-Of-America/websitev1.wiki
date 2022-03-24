@@ -16,7 +16,7 @@ We believe in internet freedom, which is why we allow our community to see what 
 
 # Building I:COA on dedicated machines.
 * [Localized Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine.)
-* [Servers]()
+* [Servers](https://github.com/Indiana-Crossroads-Of-America/website/wiki/Commercial-Agreement#article-2-discontinue-server-builds)
 
 # Team Contact/Roles
 Contacts: 
