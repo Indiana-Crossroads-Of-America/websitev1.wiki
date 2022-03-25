@@ -2,7 +2,7 @@ Welcome to the I:COA WIKI!
 
 # Enterprise & Commercial Agreement.
 
-Please see [Commercial Agreement. ](https://github.com/Indiana-Crossroads-Of-America/website/wiki/Commercial-Agreement)
+Please see [Commercial Agreement. ](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)
 
 # About 
 
