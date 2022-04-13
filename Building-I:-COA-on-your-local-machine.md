@@ -19,14 +19,14 @@ First, CD (Navigate to) an empty folder on your machine where you'd like to put 
 Next, run ``git clone https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america.git``
 ![](https://img.rlmtech.xyz/nYFUPEHdco.png)
 
- You'll have to navigate to the folder, type ``cd /indiana-crossroads-of-america``.
+ You'll have to navigate to the folder, type ``cd /website``.
 
 # Building and Launching 
 
 Next, you'll need to run ``npm i`` "You'll see DEPRECREATED notifications, they can be safely ignored."
 ![](https://img.rlmtech.xyz/RyXPA5selh.png)
 
-Lastly, you'll want to run ``npm run serve -- --port 3000``. (Note Again you'll see a lot of unrelated information. You'll know if this worked if you see this and can visit http://localhost:3000
+Lastly, you'll want to run ``npm run serve``. (Note Again you'll see a lot of unrelated information. You'll know if this worked if you see this and can visit http://localhost
 
 ![](https://img.rlmtech.xyz/e37ZQMf5n8.png)
 
