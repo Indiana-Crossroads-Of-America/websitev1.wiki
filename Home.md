@@ -18,8 +18,3 @@ We believe in internet freedom, which is why we allow members to voice their opi
 * [Localized Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine.)
 * [Servers](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)
 
-# Team Contact/Roles
-Contacts: 
->[JulesBeHere#9371 (Project Lead)](mailto:julesbehere@indianacrossroadsofamerica.com)
-
->[RossM.#9999 (Security Lead)](mailto:ross@indianacrossroadsofamerica.com)
