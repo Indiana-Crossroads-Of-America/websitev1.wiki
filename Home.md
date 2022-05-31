@@ -11,7 +11,7 @@ Indiana: Crossroads of America (I: COA) is a discord server based for residents 
 Stay tuned as we announce new features, rollouts, and more!
 
 
-We believe in internet freedom, which is why we allow our community to see what we develop and deploy. 
+We believe in internet freedom, which is why we allow members to voice their opinion & see transparency in our projects. 
 
 
 # Building I:COA on dedicated machines.
