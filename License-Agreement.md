@@ -1,11 +1,16 @@
 # Article 1 (Licensing)
-See [Licensing](https://github.com/Indiana-Crossroads-Of-America/website/blob/main/LICENSE.md)
+See [Licensing](https://github.com/Indiana-Crossroads-Of-America/website/blob/main/LICENSE.md) terms. 
 
 
-Our software is to remain free under all grounds of usage, except where donations are permitted and additional perks are granted. Perks are not used as a PAY-TO-WIN advantage, to allow more power over users, or to create clause in a scenario.
+**Our software is to remain free. This is regardless of adaption, hosts, or other changing factors**
+
+> *In the case where donations are permitted, an outlined document will be procured to deal with those grounds.*
+
+
+
 # Article 2 (Server Builds)
 
-Our software is designed to run on approved machines (globally), you are permitted to run I:COA via CLI/Localhost on your network. 
+Our software is designed to run on any machines (locally), you are **only** permitted to run I:COA via [LOCALHOST](https://en.wikipedia.org/wiki/Localhost) on your network. 
 
 # Hostable Core
 
