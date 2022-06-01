@@ -7,4 +7,8 @@ Our software is to remain free under all grounds of usage, except where donation
 
 Our software is designed to run on approved machines (globally), you are permitted to run I:COA via CLI/Localhost on your network. 
 
-If you'd like to become an official I:COA host, email [Ross](mailto:ross@indianacoa.com).
+# Hostable Core
+
+ I:COA is designed to run **solely on one server**. No additional hosts are required.
+
+*Don't ask, don't solicit.* 
