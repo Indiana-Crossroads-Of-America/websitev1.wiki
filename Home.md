@@ -4,6 +4,9 @@ We're a small non-commercial VueHostable app. We have a relatively in-depth wiki
 
 # Enterprise & Commercial Agreement.
 
+There is no reason, whatsoever that I:COA is used in an enterprise environment. **Keyword: ever** 
+
+Read about that at: 
 Please see [Commercial Agreement. ](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)
 
 # About 
