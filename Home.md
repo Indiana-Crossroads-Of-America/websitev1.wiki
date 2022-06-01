@@ -1,5 +1,7 @@
 Welcome to the I:COA WIKI!
 
+We're a small non-commercial VueHostable app. We have a relatively in-depth wiki, any questions should be forwarded to our discord.
+
 # Enterprise & Commercial Agreement.
 
 Please see [Commercial Agreement. ](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)
