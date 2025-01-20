@@ -1,6 +1,10 @@
 # **I:COA README**  
 
-_Are you looking to deploy I:COA on a server? Refer to the [Server Deployment Guide](https://github.com/Indiana-Crossroads-Of-America/website/wiki/Deploying-via-servers)._
+⚠️ _Looking to deploy to a server?_
+
+**Notice:**  
+
+Due to the discontinuation of I:COA, instructions for global deployment on a server have been dissolved and removed. For enhanced security reasons, it is now the responsibility of the user to research and implement proper deployment practices for the application.
 
 ## **Getting Started**  
 
