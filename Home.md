@@ -1,25 +1,22 @@
-Welcome to the I:COA WIKI!
+# Welcome to the I:COA Wiki  
 
-We're a small non-commercial VueHostable app. We have a relatively in-depth wiki, any questions should be forwarded to our discord.
+I:COA is a small, non-commercial, Vue-hostable application. Our wiki provides in-depth information about the platform. For any inquiries, please reach out to our community on Discord.  
 
-# Enterprise & Commercial Agreement.
+## Enterprise & Commercial Use Policy  
 
-There is no reason, whatsoever that I:COA is used in an enterprise environment. **Keyword: NO REASON** 
+I:COA is not designed for enterprise use under any circumstances. It is neither built nor tested for commercial applications and does not meet the stability requirements for such use. **There is no justification for its deployment in a commercial environment.**
+For more details, please refer to our [Commercial Agreement](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)
+## About  
 
-Read about that at: 
-Please see [Commercial Agreement. ](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)
+Indiana: Crossroads of America (I:COA) is a Discord community dedicated to residents of Indiana. We are in the process of launching a website that will provide members with access to event information, news updates, and various opportunities.  
 
-# About 
+Stay informed as we roll out new features, announcements, and enhancements.  
 
-Indiana: Crossroads of America (I: COA) is a discord server based for residents of the state of Indiana. I: COA is rolling out a website that will allow members to get event info, view the news, or apply for opportunities. 
+We strongly support internet freedom, allowing our members to express their opinions and ensuring transparency in our projects.  
 
-Stay tuned as we announce new features, rollouts, and more!
+## Hosting I:COA on Dedicated Machines  
 
+For information on setting up I:COA on your own infrastructure, please refer to the following resources:  
 
-We believe in internet freedom, which is why we allow members to voice their opinion & see transparency in our projects. 
-
-
-# Building I:COA on dedicated machines.
-* [Localized Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine.)
-* [Servers](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)
-
+- [[Hosting on Local Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine)](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine)  
+- [[Server Deployment](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)  
