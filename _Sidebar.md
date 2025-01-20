@@ -9,5 +9,5 @@ I:COA Website (Version 1) is now classified as **abandonware** and is free for u
 - Manually configure automatic building and proxy tunneling.  
 
 ### Resources:  
-- [[Node.js](https://nodejs.org/en/download/)](https://nodejs.org/en/download/)  
-- [[Git SCM](https://git-scm.com/downloads)](https://git-scm.com/downloads)
+- [Node.js](https://nodejs.org/en/download/)
+- [Git SCM](https://git-scm.com/downloads)
