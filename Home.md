@@ -18,5 +18,5 @@ We strongly support internet freedom, allowing our members to express their opin
 
 For information on setting up I:COA on your own infrastructure, please refer to the following resources:  
 
-- [[Hosting on Local Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine)](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine)  
-- [[Server Deployment](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)  
+- [Hosting on Local Machines](https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america/wiki/Building-I:-COA-on-your-local-machine)
+- [Server Deployment](https://github.com/Indiana-Crossroads-Of-America/website/wiki/License-Agreement)
