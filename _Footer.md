@@ -1,1 +1,1 @@
- [I:COA](https://indianacoa.com?ref=githubfooter) &copy;  | Information relayed are portrayed on the Public Addressable Domain, as part of the PUBLIC Information Act (PIA).
+[I:COA](https://indianacoa.com?ref=githubfooter) &copy; 
