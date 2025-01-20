@@ -1,8 +1,13 @@
-⚠️ Notice: 
+🚨 **I:COA V1 Deprecation Notice**  
 
-Do not use I:COA's code (API, .Vue hostables), media or other hosted content without appropriate consent from authorized parties.
-Using I:COA source code without prior consent from authorized parties is prohibited. 
+I:COA V1 is now deprecated. While it will continue to receive automatic Dependabot updates, end users are responsible for verifying the security of the codebase.  
 
-Resources:
-* [NodeJS](https://nodejs.org/en/download/)
-* [GitSCM](https://git-scm.com/downloads)
+⚠️ **Notice**  
+
+I:COA Website (Version 1) is now classified as **abandonware** and is free for use by any user. However, each deployment **must**:  
+- Remove all I:COA branding universally.  
+- Manually configure automatic building and proxy tunneling.  
+
+### Resources:  
+- [[Node.js](https://nodejs.org/en/download/)](https://nodejs.org/en/download/)  
+- [[Git SCM](https://git-scm.com/downloads)](https://git-scm.com/downloads)
