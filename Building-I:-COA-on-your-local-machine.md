@@ -1,37 +1,46 @@
-_Are you trying to build I: COA on a server? See [Here](https://github.com/Indiana-Crossroads-Of-America/website/wiki/Deploying-via-servers)_
+# **I:COA README**  
 
-# README
+_Are you looking to deploy I:COA on a server? Refer to the [Server Deployment Guide](https://github.com/Indiana-Crossroads-Of-America/website/wiki/Deploying-via-servers)._
 
-I:COA authorizes localized building on your machine, if you plan to implement code make a PR (Pull Request).
+## **Getting Started**  
 
-# Getting Started
+Welcome to the guide on setting up and running I:COA on your local machine.  
 
-Welcome to the tutorial on how to run I: COA on your local machine.
+### **Prerequisites**  
 
-Before we get started, ensure you have these applications on your computer
-* [GitSCM](https://git-scm.com/)
-* [NodeJS v16 - *prepackaged with NPM*](https://nodejs.org/en/download/)
-* Your preferred IDE.
+Before proceeding, ensure you have the following installed:  
+- [Git SCM](https://git-scm.com/)
+- [Node.js v16 (includes NPM)](https://nodejs.org/en/download/)
+- Your preferred **IDE**  
 
-First, CD (Navigate to) an empty folder on your machine where you'd like to put the repository.
-![](https://img.rlmtech.xyz/70gWWowU7f.png)
+### **Cloning the Repository**  
 
-Next, run ``git clone https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america.git``
-![](https://img.rlmtech.xyz/nYFUPEHdco.png)
+1. Navigate to an empty directory where you want to store the repository.  
 
- You'll have to navigate to the folder, type ``cd /website``.
+2. Run the following command to clone the repository:  
+   ```sh
+   git clone https://github.com/Indiana-Crossroads-Of-America/indiana-crossroads-of-america.git
+   ```  
 
-# Building and Launching 
+3. Navigate into the project folder:  
+   ```sh
+   cd website
+   ```  
 
-Next, you'll need to run ``npm i`` "You'll see DEPRECREATED notifications, they can be safely ignored."
-![](https://img.rlmtech.xyz/RyXPA5selh.png)
+## **Building and Launching**  
 
-Lastly, you'll want to run ``npm run serve``. (Note Again you'll see a lot of unrelated information. You'll know if this worked if you see this and can visit http://localhost
+1. Install dependencies by running:  
+   ```sh
+   npm i
+   ```
+   _Note: You may see deprecation warnings; these can be safely ignored._  
 
-![](https://img.rlmtech.xyz/e37ZQMf5n8.png)
+2. Start the development server:  
+   ```sh
+   npm run serve
+   ```  
+   _Note: The output may contain unrelated messages. You will know the setup was successful if you see confirmation messages and can access the application at:_  
+   [**http://localhost:3000/**](http://localhost:3000)  
 
-Try to visit [PORT3000](http://localhost:3000)
-
-![](https://img.rlmtech.xyz/vLxxpKRlbN.png)
-
-
+3. Verify the application is running by opening:  
+   [**http://localhost:3000/**](http://localhost:3000)  
