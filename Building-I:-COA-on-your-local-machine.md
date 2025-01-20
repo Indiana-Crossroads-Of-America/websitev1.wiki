@@ -1,4 +1,4 @@
-# **I:COA README**  
+# Localized Building
 
 ⚠️ _Looking to deploy to a server?_
 
